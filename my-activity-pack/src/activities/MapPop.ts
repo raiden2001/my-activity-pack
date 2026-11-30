@@ -1,4 +1,5 @@
 import type { IActivityHandler } from "@vertigis/workflow";
+import "./MapPop.css";
 
 /** An interface that defines the inputs of the activity. */
 interface MapPopInputs {
@@ -31,15 +32,9 @@ export interface MapPopOutputs {
  */
 export default class MapPopActivity implements IActivityHandler {
     /** Perform the execution logic of the activity. */
-    // execute(inputs: MapPopInputs): MapPopOutputs {
-    //     return {
-    //         result: `input1: ${inputs.input1}, input2: ${
-    //             inputs.input2 ?? "undefined" // change from || to ?? for nullish coalescing
-    //         }`,
-    //     };
-    async execute(
-        inputs: CustomActivityInputs
-    ): Promise <CustomActivityOutputs> {
-        return {result: "test"};
+    async execute(inputs: MapPopInputs): Promise<MapPopOutputs> {
+        return {
+            result: `input1: ${inputs.input1}, input2: ${inputs.input2 ?? "undefined"}`,
+        };
     }
 }
