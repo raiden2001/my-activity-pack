@@ -23,5 +23,5 @@ new_las = laspy.create(
 )
 
 new_las.points = ground 
-new_las.write("ground_only.laz")
+new_las.write("ground_only.las")
 print("Wrote output file: ground_only.laz successfully")
